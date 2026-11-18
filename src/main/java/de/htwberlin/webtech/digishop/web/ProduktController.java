@@ -2,11 +2,12 @@ package de.htwberlin.webtech.digishop.web;
 
 import de.htwberlin.webtech.digishop.model.Produkt;
 import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.CrossOrigin;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 import java.util.List;
-
+@CrossOrigin
 @RestController
 public class ProduktController {
 
